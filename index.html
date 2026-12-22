@@ -85,8 +85,8 @@
     <!-- ============================ PUBLICATIONS ============================
          To add a paper, copy one <div class="pub"> block.
          data-type: journal | conference | workshop | manuscript (drives the filter).
-         To show a teaser figure instead of the venue badge, replace the inside of
-         <div class="pub-thumb ..."> with <img src="assets/img/pubs/NAME.png" alt="">.
+         Teaser images live in assets/img/pubs/ (540x336 JPG, shown at 180x112).
+         Without an image, use the venue-badge form, as in the memory-form entry below.
     -->
     <section class="section" id="publications">
         <h2>Publications</h2>
@@ -103,7 +103,7 @@
         <div class="pub-group">
 
             <div class="pub" data-type="conference" id="verdict">
-                <div class="pub-thumb conference"><span class="kind">Conference</span><span class="abbr">AAMAS</span><span class="yr">2027</span></div>
+                <div class="pub-thumb has-img" aria-hidden="true"><img src="assets/img/pubs/verdict.jpg" alt="" loading="lazy"><span class="tag">AAMAS 2027</span></div>
                 <div class="pub-body">
                     <span class="pub-title">VERDICT: Verification-Based Diagnosis via Causal Topology for Multi-Agent Failure Attribution</span>
                     <p>Z. Zhao, <b class="me">X. Wang</b>, et al.<br>
@@ -112,7 +112,7 @@
             </div>
 
             <div class="pub" data-type="conference" id="intent2query">
-                <div class="pub-thumb conference"><span class="kind">Conference</span><span class="abbr">ICLR</span><span class="yr">2027</span></div>
+                <div class="pub-thumb has-img" aria-hidden="true"><img src="assets/img/pubs/intent2query.jpg" alt="" loading="lazy"><span class="tag">ICLR 2027</span></div>
                 <div class="pub-body">
                     <span class="pub-title">Intent2Query: From Natural Language Intent to Executable Spatiotemporal Queries for Multi-Agent Trajectory Retrieval</span>
                     <p><b class="me">X. Wang</b>, et al.<br>
@@ -121,7 +121,7 @@
             </div>
 
             <div class="pub" data-type="workshop" id="neoad">
-                <div class="pub-thumb workshop"><span class="kind">Workshop</span><span class="abbr">CVPRW</span><span class="yr">2026</span></div>
+                <a class="pub-thumb has-img" href="https://openaccess.thecvf.com/content/CVPR2026W/AUTOPILOT/papers/Wang_Drive_Like_Humans_Plan_Like_Machines_An_Explicit_Sense_and_CVPRW_2026_paper.pdf" tabindex="-1" aria-hidden="true"><img src="assets/img/pubs/neoad.jpg" alt="" loading="lazy"><span class="tag">CVPRW 2026</span></a>
                 <div class="pub-body">
                     <a class="pub-title" href="https://openaccess.thecvf.com/content/CVPR2026W/AUTOPILOT/papers/Wang_Drive_Like_Humans_Plan_Like_Machines_An_Explicit_Sense_and_CVPRW_2026_paper.pdf">Drive Like Humans, Plan Like Machines: An Explicit Sense and Safety Aware Autonomous Driving Framework</a>
                     <p><b class="me">X. Wang</b>, Z. An, Y. Zhang, M. Ma, D. B. Work, J. Sprinkle<br>
@@ -132,7 +132,7 @@
             </div>
 
             <div class="pub" data-type="conference" id="logiex">
-                <div class="pub-thumb conference"><span class="kind">Conference</span><span class="abbr">ICCPS</span><span class="yr">2026</span></div>
+                <a class="pub-thumb has-img" href="https://scopelab.ai/files/iccps2026_logiex.pdf" tabindex="-1" aria-hidden="true"><img src="assets/img/pubs/logiex.jpg" alt="" loading="lazy"><span class="tag">ICCPS 2026</span></a>
                 <div class="pub-body">
                     <a class="pub-title" href="https://scopelab.ai/files/iccps2026_logiex.pdf">LogiEx: Integrating Formal Logic and LLMs for Explainable Transit Planning</a>
                     <p>Z. An, <b class="me">X. Wang</b>, H. Baier, Z. Chen, A. Dubey, T. T. Johnson, J. Sprinkle, et al.<br>
@@ -142,7 +142,7 @@
             </div>
 
             <div class="pub" data-type="journal" id="llm-transportation">
-                <div class="pub-thumb journal"><span class="kind">Journal</span><span class="abbr">Inf. Fusion</span><span class="yr">2026</span></div>
+                <a class="pub-thumb has-img" href="https://arxiv.org/abs/2503.21330" tabindex="-1" aria-hidden="true"><img src="assets/img/pubs/llm-transportation.jpg" alt="" loading="lazy"><span class="tag">Inf. Fusion 2026</span></a>
                 <div class="pub-body">
                     <a class="pub-title" href="https://arxiv.org/abs/2503.21330">Large Language Models for Transportation Research: Methodologies, State of the Art, and Future Opportunities</a>
                     <p>Y. Yan, B. Zou, Y. Liao, G. Xu, R. Yao, H. Fan, J. Sun, <b class="me">X. Wang</b>, J. Sprinkle, et al.<br>
@@ -152,7 +152,7 @@
             </div>
 
             <div class="pub" data-type="journal" id="safety-driven-control">
-                <div class="pub-thumb journal"><span class="kind">Journal</span><span class="abbr">T-ITS</span><span class="yr">2025</span></div>
+                <a class="pub-thumb has-img" href="https://ieeexplore.ieee.org/abstract/document/11197548" tabindex="-1" aria-hidden="true"><img src="assets/img/pubs/safety-driven-control.jpg" alt="" loading="lazy"><span class="tag">T-ITS 2025</span></a>
                 <div class="pub-body">
                     <a class="pub-title" href="https://ieeexplore.ieee.org/abstract/document/11197548">A Safety-Driven Interpretable Model for Vehicle Control with Impact on Traffic</a>
                     <p><b class="me">X. Wang</b>, Y. Yang, Y. Shangguan, W. Yan, Z. An, M. Bunting, M. Nice, et al.<br>
@@ -162,7 +162,7 @@
             </div>
 
             <div class="pub" data-type="journal" id="circles-100-cavs">
-                <div class="pub-thumb journal"><span class="kind">Journal</span><span class="abbr">IEEE CSM</span><span class="yr">2025</span></div>
+                <a class="pub-thumb has-img" href="https://ieeexplore.ieee.org/abstract/document/10858622" tabindex="-1" aria-hidden="true"><img src="assets/img/pubs/circles-100-cavs.jpg" alt="" loading="lazy"><span class="tag">IEEE CSM 2025</span></a>
                 <div class="pub-body">
                     <a class="pub-title" href="https://ieeexplore.ieee.org/abstract/document/10858622">Traffic Control via Connected and Automated Vehicles (CAVs): An Open-Road Field Experiment with 100 CAVs</a>
                     <p>J. W. Lee, H. Wang, K. Jang, &hellip;, <b class="me">X. Wang</b>, &hellip;, A. M. Bayen (CIRCLES Consortium, 60+ authors)<br>
@@ -172,7 +172,7 @@
             </div>
 
             <div class="pub" data-type="conference" id="acc-classification">
-                <div class="pub-thumb conference"><span class="kind">Conference</span><span class="abbr">ICCPS</span><span class="yr">2025</span></div>
+                <a class="pub-thumb has-img" href="https://dl.acm.org/doi/abs/10.1145/3716550.3722015" tabindex="-1" aria-hidden="true"><img src="assets/img/pubs/acc-classification.jpg" alt="" loading="lazy"><span class="tag">ICCPS 2025</span></a>
                 <div class="pub-body">
                     <a class="pub-title" href="https://dl.acm.org/doi/abs/10.1145/3716550.3722015">Human-In-The-Loop Classification of Adaptive Cruise Control at a Freeway Scale</a>
                     <p><b class="me">X. Wang</b>, M. Nice, M. Bunting, F. Wu, M. L. Delle Monache, J. W. Lee, B. Piccoli, et al.<br>
@@ -182,7 +182,7 @@
             </div>
 
             <div class="pub" data-type="conference" id="robustness-verification">
-                <div class="pub-thumb conference"><span class="kind">Conference</span><span class="abbr">FICC</span><span class="yr">2025</span></div>
+                <a class="pub-thumb has-img" href="https://link.springer.com/chapter/10.1007/978-3-031-84460-7_36" tabindex="-1" aria-hidden="true"><img src="assets/img/pubs/robustness-verification.jpg" alt="" loading="lazy"><span class="tag">FICC 2025</span></a>
                 <div class="pub-body">
                     <a class="pub-title" href="https://link.springer.com/chapter/10.1007/978-3-031-84460-7_36">Robustness Verification for Knowledge-Based Logic of Risky Driving Scenes</a>
                     <p><b class="me">X. Wang</b>, A. Liang, J. Sprinkle, T. T. Johnson<br>
@@ -192,7 +192,7 @@
             </div>
 
             <div class="pub" data-type="workshop" id="llm-mcts">
-                <div class="pub-thumb workshop"><span class="kind">Ext. Abstract</span><span class="abbr">AAMAS</span><span class="yr">2025</span></div>
+                <a class="pub-thumb has-img" href="https://arxiv.org/abs/2505.00610" tabindex="-1" aria-hidden="true"><img src="assets/img/pubs/llm-mcts.jpg" alt="" loading="lazy"><span class="tag">AAMAS 2025</span></a>
                 <div class="pub-body">
                     <a class="pub-title" href="https://arxiv.org/abs/2505.00610">Combining LLMs with Logic-Based Framework to Explain MCTS</a>
                     <p>Z. An, <b class="me">X. Wang</b>, H. Baier, Z. Chen, A. Dubey, T. T. Johnson, J. Sprinkle, A. Mukhopadhyay, M. Ma<br>
@@ -202,7 +202,7 @@
             </div>
 
             <div class="pub" data-type="workshop" id="transportation-big-data">
-                <div class="pub-thumb workshop"><span class="kind">Workshop</span><span class="abbr">DESTION</span><span class="yr">2025</span></div>
+                <a class="pub-thumb has-img" href="https://dl.acm.org/doi/abs/10.1145/3722573.3727833" tabindex="-1" aria-hidden="true"><img src="assets/img/pubs/transportation-big-data.jpg" alt="" loading="lazy"><span class="tag">DESTION 2025</span></a>
                 <div class="pub-body">
                     <a class="pub-title" href="https://dl.acm.org/doi/abs/10.1145/3722573.3727833">Enabling Analysis and Visualization of Transportation Big Data</a>
                     <p>S. Rees, J. Sprinkle, <b class="me">X. Wang</b>, M. Bunting, D. B. Work, J. W. Lee, M. L. Delle Monache, et al.<br>
@@ -212,7 +212,7 @@
             </div>
 
             <div class="pub" data-type="conference" id="fsm-controller">
-                <div class="pub-thumb conference"><span class="kind">Conference</span><span class="abbr">ITSC</span><span class="yr">2024</span></div>
+                <a class="pub-thumb has-img" href="https://ieeexplore.ieee.org/abstract/document/10920044" tabindex="-1" aria-hidden="true"><img src="assets/img/pubs/fsm-controller.jpg" alt="" loading="lazy"><span class="tag">ITSC 2024</span></a>
                 <div class="pub-body">
                     <a class="pub-title" href="https://ieeexplore.ieee.org/abstract/document/10920044">Interpretable Finite State Machine Controller: A Case Study on Lane Merge Yield Mode</a>
                     <p><b class="me">X. Wang</b>, Y. Yang, Y. Shangguan, W. Yan, Z. An, M. Bunting, M. Nice, et al.<br>
@@ -223,7 +223,7 @@
             </div>
 
             <div class="pub" data-type="conference" id="wireless-charging">
-                <div class="pub-thumb conference"><span class="kind">Conference</span><span class="abbr">ITSC</span><span class="yr">2024</span></div>
+                <a class="pub-thumb has-img" href="https://ieeexplore.ieee.org/abstract/document/10919581" tabindex="-1" aria-hidden="true"><img src="assets/img/pubs/wireless-charging.jpg" alt="" loading="lazy"><span class="tag">ITSC 2024</span></a>
                 <div class="pub-body">
                     <a class="pub-title" href="https://ieeexplore.ieee.org/abstract/document/10919581">Improving Dynamic Wireless Charging System Performance for Electric Vehicles Through Variable Speed Limit Control Integration</a>
                     <p>G. Xu, <b class="me">X. Wang</b>, R. Yao, Y. Liao, J. Sun, X. Cheng, H. Fan, Z. Wang, B. Ozpineci, et al.<br>
@@ -234,7 +234,7 @@
             </div>
 
             <div class="pub" data-type="conference" id="rl-latency">
-                <div class="pub-thumb conference"><span class="kind">Conference</span><span class="abbr">IV</span><span class="yr">2024</span></div>
+                <a class="pub-thumb has-img" href="https://ieeexplore.ieee.org/abstract/document/10588394" tabindex="-1" aria-hidden="true"><img src="assets/img/pubs/rl-latency.jpg" alt="" loading="lazy"><span class="tag">IV 2024</span></a>
                 <div class="pub-body">
                     <a class="pub-title" href="https://ieeexplore.ieee.org/abstract/document/10588394">Reinforcement Learning with Communication Latency with Application to Stop-and-Go Wave Dissipation</a>
                     <p>A. Richardson, <b class="me">X. Wang</b>, A. Dubey, J. Sprinkle<br>
@@ -244,7 +244,7 @@
             </div>
 
             <div class="pub" data-type="conference" id="fitness-tracker">
-                <div class="pub-thumb conference"><span class="kind">Conference</span><span class="abbr">FISTS</span><span class="yr">2024</span></div>
+                <a class="pub-thumb has-img" href="https://ieeexplore.ieee.org/abstract/document/10485592" tabindex="-1" aria-hidden="true"><img src="assets/img/pubs/fitness-tracker.jpg" alt="" loading="lazy"><span class="tag">FISTS 2024</span></a>
                 <div class="pub-body">
                     <a class="pub-title" href="https://ieeexplore.ieee.org/abstract/document/10485592">Using Automated Vehicle Data as a Fitness Tracker for Sustainability</a>
                     <p><b class="me">X. Wang</b>, S. Onwumelu, J. Sprinkle<br>
@@ -254,7 +254,7 @@
             </div>
 
             <div class="pub" data-type="conference" id="runtime-monitoring">
-                <div class="pub-thumb conference"><span class="kind">Conference</span><span class="abbr">RV</span><span class="yr">2023</span></div>
+                <a class="pub-thumb has-img" href="https://link.springer.com/chapter/10.1007/978-3-031-44267-4_21" tabindex="-1" aria-hidden="true"><img src="assets/img/pubs/runtime-monitoring.jpg" alt="" loading="lazy"><span class="tag">RV 2023</span></a>
                 <div class="pub-body">
                     <a class="pub-title" href="https://link.springer.com/chapter/10.1007/978-3-031-44267-4_21">Runtime Monitoring of Accidents in Driving Recordings with Multi-Type Logic in Empirical Models</a>
                     <p>Z. An*, <b class="me">X. Wang*</b>, T. T. Johnson, J. Sprinkle, M. Ma<br>
