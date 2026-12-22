@@ -15,7 +15,7 @@ Plain HTML and CSS, with no build step.
 ## Updating
 
 - **News, talks, honors:** add an `<li>` at the top of the list in `index.html`. Items in the `hidden` list appear after "Show more...".
-- **Publications:** copy one `<div class="pub">` block. Set `data-type` to `journal`, `conference`, `workshop` or `manuscript`; the filter buttons and their counts update automatically. To show a teaser figure instead of the venue badge, put `<img src="assets/img/pubs/NAME.png" alt="">` inside the `pub-thumb` div.
+- **Publications:** copy one `<div class="pub">` block. Set `data-type` to `journal`, `conference`, `workshop` or `manuscript`; the filter buttons and their counts update automatically. Teaser images go in `assets/img/pubs/` as 540×336 JPGs (shown at 180×112); copy the `pub-thumb has-img` markup from an existing entry. A paper without an image can use the venue-badge form, as the memory-form entry does.
 - **CV:** replace `assets/pdf/Xia_Wang_CV.pdf`.
 
 ## Preview locally
