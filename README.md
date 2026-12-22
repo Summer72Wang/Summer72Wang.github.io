@@ -10,6 +10,8 @@ Plain HTML and CSS, with no build step.
 | `style.css` | All styling |
 | `assets/img/profile.jpg` | Profile photo |
 | `assets/pdf/Xia_Wang_CV.pdf` | CV linked from the header |
+| `favicon.ico`, `icon-192.png`, `apple-touch-icon.png` | Browser tab and home-screen icons |
+| `assets/img/pubs/`, `assets/files/` | Publication teaser images; posters, slides and talk videos |
 | `publications/`, `cv/` | Redirects from the old site's URLs |
 
 ## Updating
