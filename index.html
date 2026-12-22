@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Xia (Summer) Wang</title>
+    <meta name="description" content="Xia (Summer) Wang, Ph.D. candidate in Computer Science at Vanderbilt University, working on interpretable, safety-aware AI for autonomous vehicles and cyber-physical systems.">
+    <meta property="og:title" content="Xia (Summer) Wang">
+    <meta property="og:description" content="Ph.D. candidate in Computer Science at Vanderbilt University: interpretable, safety-aware AI for autonomous vehicles and cyber-physical systems.">
+    <meta property="og:image" content="https://summer72wang.github.io/assets/img/profile.jpg">
+    <meta property="og:url" content="https://summer72wang.github.io/">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23003373'/%3E%3Ctext x='32' y='42' font-family='Helvetica,Arial,sans-serif' font-size='26' font-weight='700' fill='white' text-anchor='middle'%3EXW%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;1,400&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="main">
+
+    <header id="header">
+        <a href="#">HOME</a><span class="sep">/</span><a href="#publications">PUBLICATIONS</a><span class="sep">/</span><a href="assets/pdf/Xia_Wang_CV.pdf">CV</a>
+    </header>
+
+    <!-- ============================ PROFILE ============================ -->
+    <div id="profile">
+        <div id="profile-pic">
+            <img src="assets/img/profile.jpg" alt="Photo of Xia (Summer) Wang">
+            <p class="links">
+                <a href="https://scholar.google.com/citations?user=buIQBV0AAAAJ">Google Scholar</a><span class="sep">/</span><a href="https://github.com/Summer72Wang">GitHub</a><br>
+                <a href="https://www.linkedin.com/in/xia-summer-wang/">LinkedIn</a><span class="sep">/</span><a href="https://orcid.org/0000-0003-0674-3692">ORCID</a><span class="sep">/</span><a href="assets/pdf/Xia_Wang_CV.pdf">CV</a>
+            </p>
+        </div>
+        <div id="profile-intro">
+            <h1 id="profile-name">Xia (Summer) Wang<span class="cn">王夏</span></h1>
+            <div id="profile-title">Ph.D. Candidate in Computer Science, <a href="https://www.vanderbilt.edu/">Vanderbilt University</a></div>
+            <p>
+                I am a Ph.D. candidate advised by Prof. <a href="https://scholar.google.com/citations?user=HNJQS0gAAAAJ&amp;hl=en">Jonathan Sprinkle</a>.
+                I develop <b>interpretable, safety-aware, and human-centered AI for autonomous vehicles and cyber-physical systems</b>,
+                combining machine learning, large language models and agents, and formal methods. My work spans knowledge-integrated
+                end-to-end planning, adaptive cruise control trajectory classification, runtime monitoring, logic-based safety
+                verification, and natural-language querying of driving data, validated on real systems such as the 100-vehicle
+                <a href="https://circles-consortium.github.io/index.html">CIRCLES</a> open-road experiment.
+            </p>
+            <p>
+                My dissertation, <i>Signals, Specifications, Scenarios: A Verifiable Loop for Learning-Enabled Autonomous Driving</i>,
+                connects these through shared behavioral specifications that make driving behavior observable, decisions auditable,
+                and scenario-based verification systematic.
+            </p>
+            <p>
+                Before my Ph.D., I spent eight years in industry working on recommender systems, risk-control machine learning, and
+                banking systems. I received my B.S. in Information Systems and Information Management and my M.S. in Management Science
+                and Engineering from Shanghai University of Finance and Economics.
+            </p>
+            <p class="contact">
+                Email: xia.wang [at] vanderbilt [dot] edu<br>
+                Department of Computer Science, Vanderbilt University, Nashville, TN
+            </p>
+        </div>
+    </div>
+
+    <!-- ============================ NEWS ============================ -->
+    <section class="section" id="news">
+        <h2>News</h2>
+        <ul class="dated">
+            <li><span class="date">Nov 2026</span><span>Passed my Ph.D. Qualifying Examination, <i>Signals, Specifications, Scenarios: A Verifiable Loop for Learning-Enabled Autonomous Driving</i>.</span></li>
+            <li><span class="date">Jun 2026</span><span><a href="#neoad">Drive Like Humans, Plan Like Machines</a> received the <b>Best Student Paper Award</b> at the CVPR 2026 Autopilot Workshop in Denver, CO.</span></li>
+            <li><span class="date">May 2026</span><span>Joined <b>UiPath</b> in Bellevue, WA as an AI Engineering Intern, working on agentic retrieval for enterprise RAG.</span></li>
+            <li><span class="date">Jul 2025</span><span>Our student-led project on BEV-based trajectory planning with safety logic and LLM interpretability was funded by the <b>Lacy-Fischer Interdisciplinary Research Grant</b> from the Vanderbilt Graduate School.</span></li>
+            <li><span class="date">May 2025</span><span>Presented <a href="#acc-classification">Human-In-The-Loop Classification of Adaptive Cruise Control at a Freeway Scale</a> at ACM/IEEE ICCPS 2025 in Irvine, CA.</span></li>
+            <li><span class="date">May 2025</span><span>Joined Institution Lab Inc. in New York City as a Research Intern, leading the design of ALAN, an emotion-aware multimodal AI art companion for a VR exhibition.</span></li>
+        </ul>
+        <ul class="dated" id="more-news" hidden>
+            <li><span class="date">Sep 2024</span><span>Presented our <a href="#fsm-controller">interpretable finite state machine controller</a> at IEEE ITSC 2024 in Edmonton, Canada. Our paper on <a href="#wireless-charging">dynamic wireless charging with variable speed limit control</a> received the <b>Best Application Paper Award</b>.</span></li>
+            <li><span class="date">Apr 2024</span><span>Presented our runtime monitoring work at the CRA-WP Grad Cohort Workshop for Women in Minneapolis, MN.</span></li>
+            <li><span class="date">Feb 2024</span><span>Presented <a href="#fitness-tracker">Using Automated Vehicle Data as a Fitness Tracker for Sustainability</a> at IEEE FISTS 2024 in Riverside, CA.</span></li>
+            <li><span class="date">Oct 2023</span><span>Presented <a href="#runtime-monitoring">Runtime Monitoring of Accidents in Driving Recordings</a> at RV 2023 in Thessaloniki, Greece.</span></li>
+            <li><span class="date">May 2023</span><span>Attended CPS-IoT Week 2023 in San Antonio, TX.</span></li>
+            <li><span class="date">Aug 2022</span><span>Started my Ph.D. in Computer Science at Vanderbilt University.</span></li>
+        </ul>
+        <button class="show-btn" aria-controls="more-news" aria-expanded="false">Show more...</button>
+    </section>
+
+    <!-- ============================ PUBLICATIONS ============================
+         To add a paper, copy one <div class="pub"> block.
+         data-type: journal | conference | workshop | manuscript (drives the filter).
+         To show a teaser figure instead of the venue badge, replace the inside of
+         <div class="pub-thumb ..."> with <img src="assets/img/pubs/NAME.png" alt="">.
+    -->
+    <section class="section" id="publications">
+        <h2>Publications</h2>
+        <p class="pub-note">* equal contribution. See also <a href="https://scholar.google.com/citations?user=buIQBV0AAAAJ">Google Scholar</a>.</p>
+
+        <div class="pub-filter" role="group" aria-label="Filter publications">
+            <button class="active" data-filter="all" aria-pressed="true">All <span class="count"></span></button>
+            <button data-filter="journal" aria-pressed="false">Journal <span class="count"></span></button>
+            <button data-filter="conference" aria-pressed="false">Conference <span class="count"></span></button>
+            <button data-filter="workshop" aria-pressed="false">Workshop &amp; Extended Abstract <span class="count"></span></button>
+            <button data-filter="manuscript" aria-pressed="false">Under Review &amp; In Preparation <span class="count"></span></button>
+        </div>
+
+        <div class="pub-group">
+
+            <div class="pub" data-type="conference" id="intent2query">
+                <div class="pub-thumb conference"><span class="kind">Conference</span><span class="abbr">ICLR</span><span class="yr">2027</span></div>
+                <div class="pub-body">
+                    <span class="pub-title">Intent2Query: From Natural Language Intent to Executable Spatiotemporal Queries for Multi-Agent Trajectory Retrieval</span>
+                    <p><b class="me">X. Wang</b>, et al.<br>
+                    <span class="venue">International Conference on Learning Representations (ICLR)</span>, 2027</p>
+                </div>
+            </div>
+
+            <div class="pub" data-type="workshop" id="neoad">
+                <div class="pub-thumb workshop"><span class="kind">Workshop</span><span class="abbr">CVPRW</span><span class="yr">2026</span></div>
+                <div class="pub-body">
+                    <a class="pub-title" href="https://openaccess.thecvf.com/content/CVPR2026W/AUTOPILOT/papers/Wang_Drive_Like_Humans_Plan_Like_Machines_An_Explicit_Sense_and_CVPRW_2026_paper.pdf">Drive Like Humans, Plan Like Machines: An Explicit Sense and Safety Aware Autonomous Driving Framework</a>
+                    <p><b class="me">X. Wang</b>, Z. An, Y. Zhang, M. Ma, D. B. Work, J. Sprinkle<br>
+                    <span class="venue">IEEE/CVF CVPR Workshops (Autopilot Workshop)</span>, 2026<br>
+                    <span class="award">Best Student Paper Award</span><br>
+                    <span class="pub-links"><a href="https://openaccess.thecvf.com/content/CVPR2026W/AUTOPILOT/papers/Wang_Drive_Like_Humans_Plan_Like_Machines_An_Explicit_Sense_and_CVPRW_2026_paper.pdf">PDF</a></span></p>
+                </div>
+            </div>
+
+            <div class="pub" data-type="conference" id="logiex">
+                <div class="pub-thumb conference"><span class="kind">Conference</span><span class="abbr">ICCPS</span><span class="yr">2026</span></div>
+                <div class="pub-body">
+                    <a class="pub-title" href="https://scopelab.ai/files/iccps2026_logiex.pdf">LogiEx: Integrating Formal Logic and LLMs for Explainable Transit Planning</a>
+                    <p>Z. An, <b class="me">X. Wang</b>, H. Baier, Z. Chen, A. Dubey, T. T. Johnson, J. Sprinkle, et al.<br>
+                    <span class="venue">17th ACM/IEEE International Conference on Cyber-Physical Systems (ICCPS)</span>, 2026<br>
+                    <span class="pub-links"><a href="https://scopelab.ai/files/iccps2026_logiex.pdf">PDF</a></span></p>
+                </div>
+            </div>
+
+            <div class="pub" data-type="journal" id="llm-transportation">
+                <div class="pub-thumb journal"><span class="kind">Journal</span><span class="abbr">Inf. Fusion</span><span class="yr">2026</span></div>
+                <div class="pub-body">
+                    <a class="pub-title" href="https://arxiv.org/abs/2503.21330">Large Language Models for Transportation Research: Methodologies, State of the Art, and Future Opportunities</a>
+                    <p>Y. Yan, B. Zou, Y. Liao, G. Xu, R. Yao, H. Fan, J. Sun, <b class="me">X. Wang</b>, J. Sprinkle, et al.<br>
+                    <span class="venue">Information Fusion</span>, article 104546, 2026<br>
+                    <span class="pub-links"><a href="https://arxiv.org/abs/2503.21330">arXiv</a></span></p>
+                </div>
+            </div>
+
+            <div class="pub" data-type="journal" id="safety-driven-control">
+                <div class="pub-thumb journal"><span class="kind">Journal</span><span class="abbr">T-ITS</span><span class="yr">2025</span></div>
+                <div class="pub-body">
+                    <a class="pub-title" href="https://ieeexplore.ieee.org/abstract/document/11197548">A Safety-Driven Interpretable Model for Vehicle Control with Impact on Traffic</a>
+                    <p><b class="me">X. Wang</b>, Y. Yang, Y. Shangguan, W. Yan, Z. An, M. Bunting, M. Nice, et al.<br>
+                    <span class="venue">IEEE Transactions on Intelligent Transportation Systems (T-ITS)</span>, 2025<br>
+                    <span class="pub-links"><a href="https://ieeexplore.ieee.org/abstract/document/11197548">Paper</a></span></p>
+                </div>
+            </div>
+
+            <div class="pub" data-type="journal" id="circles-100-cavs">
+                <div class="pub-thumb journal"><span class="kind">Journal</span><span class="abbr">IEEE CSM</span><span class="yr">2025</span></div>
+                <div class="pub-body">
+                    <a class="pub-title" href="https://ieeexplore.ieee.org/abstract/document/10858622">Traffic Control via Connected and Automated Vehicles (CAVs): An Open-Road Field Experiment with 100 CAVs</a>
+                    <p>J. W. Lee, H. Wang, K. Jang, &hellip;, <b class="me">X. Wang</b>, &hellip;, A. M. Bayen (CIRCLES Consortium, 60+ authors)<br>
+                    <span class="venue">IEEE Control Systems Magazine</span>, 45(1):28&ndash;60, 2025<br>
+                    <span class="pub-links"><a href="https://ieeexplore.ieee.org/abstract/document/10858622">Paper</a><span class="dot">&bull;</span><a href="https://www.vanderbilt.edu/quantumpotential/video-series/less-traffic/">Micro film</a><span class="dot">&bull;</span><a href="https://engineering.vanderbilt.edu/2022/11/23/ai-powered-cruise-control-system-may-pave-the-way-to-fuel-efficiency-and-traffic-relief/">News story</a></span></p>
+                </div>
+            </div>
+
+            <div class="pub" data-type="conference" id="acc-classification">
+                <div class="pub-thumb conference"><span class="kind">Conference</span><span class="abbr">ICCPS</span><span class="yr">2025</span></div>
+                <div class="pub-body">
+                    <a class="pub-title" href="https://dl.acm.org/doi/abs/10.1145/3716550.3722015">Human-In-The-Loop Classification of Adaptive Cruise Control at a Freeway Scale</a>
+                    <p><b class="me">X. Wang</b>, M. Nice, M. Bunting, F. Wu, M. L. Delle Monache, J. W. Lee, B. Piccoli, et al.<br>
+                    <span class="venue">16th ACM/IEEE International Conference on Cyber-Physical Systems (ICCPS)</span>, 2025<br>
+                    <span class="pub-links"><a href="https://dl.acm.org/doi/abs/10.1145/3716550.3722015">Paper</a></span></p>
+                </div>
+            </div>
+
+            <div class="pub" data-type="conference" id="robustness-verification">
+                <div class="pub-thumb conference"><span class="kind">Conference</span><span class="abbr">FICC</span><span class="yr">2025</span></div>
+                <div class="pub-body">
+                    <a class="pub-title" href="https://link.springer.com/chapter/10.1007/978-3-031-84460-7_36">Robustness Verification for Knowledge-Based Logic of Risky Driving Scenes</a>
+                    <p><b class="me">X. Wang</b>, A. Liang, J. Sprinkle, T. T. Johnson<br>
+                    <span class="venue">Future of Information and Communication Conference (FICC), Advances in Information and Communication</span>, Springer, pp. 572&ndash;585, 2025<br>
+                    <span class="pub-links"><a href="https://link.springer.com/chapter/10.1007/978-3-031-84460-7_36">Paper</a></span></p>
+                </div>
+            </div>
+
+            <div class="pub" data-type="workshop" id="llm-mcts">
+                <div class="pub-thumb workshop"><span class="kind">Ext. Abstract</span><span class="abbr">AAMAS</span><span class="yr">2025</span></div>
+                <div class="pub-body">
+                    <a class="pub-title" href="https://arxiv.org/abs/2505.00610">Combining LLMs with Logic-Based Framework to Explain MCTS</a>
+                    <p>Z. An, <b class="me">X. Wang</b>, H. Baier, Z. Chen, A. Dubey, T. T. Johnson, J. Sprinkle, A. Mukhopadhyay, M. Ma<br>
+                    <span class="venue">24th International Conference on Autonomous Agents and Multiagent Systems (AAMAS), Extended Abstract</span>, 2025<br>
+                    <span class="pub-links"><a href="https://arxiv.org/abs/2505.00610">arXiv</a></span></p>
+                </div>
+            </div>
+
+            <div class="pub" data-type="workshop" id="transportation-big-data">
+                <div class="pub-thumb workshop"><span class="kind">Workshop</span><span class="abbr">DESTION</span><span class="yr">2025</span></div>
+                <div class="pub-body">
+                    <a class="pub-title" href="https://dl.acm.org/doi/abs/10.1145/3722573.3727833">Enabling Analysis and Visualization of Transportation Big Data</a>
+                    <p>S. Rees, J. Sprinkle, <b class="me">X. Wang</b>, M. Bunting, D. B. Work, J. W. Lee, M. L. Delle Monache, et al.<br>
+                    <span class="venue">7th Workshop on Design Automation for CPS and IoT (DESTION)</span>, pp. 1&ndash;6, 2025<br>
+                    <span class="pub-links"><a href="https://dl.acm.org/doi/abs/10.1145/3722573.3727833">Paper</a></span></p>
+                </div>
+            </div>
+
+            <div class="pub" data-type="conference" id="fsm-controller">
+                <div class="pub-thumb conference"><span class="kind">Conference</span><span class="abbr">ITSC</span><span class="yr">2024</span></div>
+                <div class="pub-body">
+                    <a class="pub-title" href="https://ieeexplore.ieee.org/abstract/document/10920044">Interpretable Finite State Machine Controller: A Case Study on Lane Merge Yield Mode</a>
+                    <p><b class="me">X. Wang</b>, Y. Yang, Y. Shangguan, W. Yan, Z. An, M. Bunting, M. Nice, et al.<br>
+                    <span class="venue">27th IEEE International Conference on Intelligent Transportation Systems (ITSC)</span>, 2024<br>
+                    <span class="award">N.P. Zeng Award for Best Paper, Vanderbilt University</span><br>
+                    <span class="pub-links"><a href="https://ieeexplore.ieee.org/abstract/document/10920044">Paper</a></span></p>
+                </div>
+            </div>
+
+            <div class="pub" data-type="conference" id="wireless-charging">
+                <div class="pub-thumb conference"><span class="kind">Conference</span><span class="abbr">ITSC</span><span class="yr">2024</span></div>
+                <div class="pub-body">
+                    <a class="pub-title" href="https://ieeexplore.ieee.org/abstract/document/10919581">Improving Dynamic Wireless Charging System Performance for Electric Vehicles Through Variable Speed Limit Control Integration</a>
+                    <p>G. Xu, <b class="me">X. Wang</b>, R. Yao, Y. Liao, J. Sun, X. Cheng, H. Fan, Z. Wang, B. Ozpineci, et al.<br>
+                    <span class="venue">27th IEEE International Conference on Intelligent Transportation Systems (ITSC)</span>, 2024<br>
+                    <span class="award">Best Application Paper Award</span><br>
+                    <span class="pub-links"><a href="https://ieeexplore.ieee.org/abstract/document/10919581">Paper</a></span></p>
+                </div>
+            </div>
+
+            <div class="pub" data-type="conference" id="rl-latency">
+                <div class="pub-thumb conference"><span class="kind">Conference</span><span class="abbr">IV</span><span class="yr">2024</span></div>
+                <div class="pub-body">
+                    <a class="pub-title" href="https://ieeexplore.ieee.org/abstract/document/10588394">Reinforcement Learning with Communication Latency with Application to Stop-and-Go Wave Dissipation</a>
+                    <p>A. Richardson, <b class="me">X. Wang</b>, A. Dubey, J. Sprinkle<br>
+                    <span class="venue">35th IEEE Intelligent Vehicles Symposium (IV)</span>, pp. 1187&ndash;1193, 2024<br>
+                    <span class="pub-links"><a href="https://ieeexplore.ieee.org/abstract/document/10588394">Paper</a></span></p>
+                </div>
+            </div>
+
+            <div class="pub" data-type="conference" id="fitness-tracker">
+                <div class="pub-thumb conference"><span class="kind">Conference</span><span class="abbr">FISTS</span><span class="yr">2024</span></div>
+                <div class="pub-body">
+                    <a class="pub-title" href="https://ieeexplore.ieee.org/abstract/document/10485592">Using Automated Vehicle Data as a Fitness Tracker for Sustainability</a>
+                    <p><b class="me">X. Wang</b>, S. Onwumelu, J. Sprinkle<br>
+                    <span class="venue">4th IEEE Forum for Innovative Sustainable Transportation Systems (FISTS)</span>, pp. 1&ndash;6, 2024<br>
+                    <span class="pub-links"><a href="https://ieeexplore.ieee.org/abstract/document/10485592">Paper</a></span></p>
+                </div>
+            </div>
+
+            <div class="pub" data-type="conference" id="runtime-monitoring">
+                <div class="pub-thumb conference"><span class="kind">Conference</span><span class="abbr">RV</span><span class="yr">2023</span></div>
+                <div class="pub-body">
+                    <a class="pub-title" href="https://link.springer.com/chapter/10.1007/978-3-031-44267-4_21">Runtime Monitoring of Accidents in Driving Recordings with Multi-Type Logic in Empirical Models</a>
+                    <p>Z. An*, <b class="me">X. Wang*</b>, T. T. Johnson, J. Sprinkle, M. Ma<br>
+                    <span class="venue">23rd International Conference on Runtime Verification (RV), LNCS</span>, Springer, pp. 376&ndash;388, 2023<br>
+                    <span class="pub-links"><a href="https://link.springer.com/chapter/10.1007/978-3-031-44267-4_21">Paper</a></span></p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="pub-group">
+            <h3>Under Review and In Preparation</h3>
+
+            <div class="pub" data-type="manuscript" id="verdict">
+                <div class="pub-thumb manuscript"><span class="kind">Manuscript</span><span class="abbr">AAMAS</span><span class="yr">Under review</span></div>
+                <div class="pub-body">
+                    <span class="pub-title">VERDICT: Verification-Based Diagnosis via Causal Topology for Multi-Agent Failure Attribution</span>
+                    <p>Z. Zhao, <b class="me">X. Wang</b>, et al.<br>
+                    <span class="venue">Under review at the International Conference on Autonomous Agents and Multiagent Systems (AAMAS)</span>, 2027</p>
+                </div>
+            </div>
+
+            <div class="pub" data-type="manuscript" id="memory-form">
+                <div class="pub-thumb manuscript"><span class="kind">Manuscript</span><span class="abbr">In prep.</span><span class="yr">2026</span></div>
+                <div class="pub-body">
+                    <span class="pub-title">What Property of Experience Determines Its Optimal Memory Form? Toward Memory Form Selection for Language Agents</span>
+                    <p><b class="me">X. Wang</b>, et al.<br>
+                    <span class="venue">Manuscript in preparation</span>, 2026</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================ HONORS ============================ -->
+    <section class="section" id="honors">
+        <h2>Honors and Awards</h2>
+        <ul class="dated">
+            <li><span class="date">2026</span><span><b>Best Student Paper Award</b>, CVPR 2026 Autopilot Workshop, for <a href="#neoad">Drive Like Humans, Plan Like Machines</a></span></li>
+            <li><span class="date">2025</span><span><b>Lacy-Fischer Interdisciplinary Research Grant</b> ($7,500), Vanderbilt Graduate School, as lead applicant</span></li>
+            <li><span class="date">2025</span><span><b>N.P. Zeng Award for Best Paper</b> ($5,000), Vanderbilt University, for the <a href="#fsm-controller">interpretable finite state machine controller</a></span></li>
+            <li><span class="date">2024</span><span><b>Best Application Paper Award</b>, IEEE ITSC 2024, Edmonton, Canada, for <a href="#wireless-charging">dynamic wireless charging with variable speed limit control</a></span></li>
+            <li><span class="date">2024</span><span><b>IEEE ITS Society Institutional Lead Award</b>, to the CIRCLES Consortium (as a member), for the largest open-road traffic control experiment and data capture to date</span></li>
+            <li><span class="date">2023</span><span><b>Graduate School Travel Grant</b> ($1,000), Vanderbilt University, to present at RV 2023</span></li>
+        </ul>
+        <ul class="dated" id="more-honors" hidden>
+            <li><span class="date">2015</span><span>Excellent Graduate Award, Shanghai University of Finance and Economics</span></li>
+            <li><span class="date">2014</span><span>National Scholarship (China)</span></li>
+            <li><span class="date">2014</span><span>Academic Scholarship, Shanghai University of Finance and Economics</span></li>
+            <li><span class="date">2010, 2011</span><span>People&rsquo;s Scholarship, Shanghai University of Finance and Economics</span></li>
+        </ul>
+        <button class="show-btn" aria-controls="more-honors" aria-expanded="false">Show more...</button>
+    </section>
+
+    <!-- ============================ TALKS ============================ -->
+    <section class="section" id="talks">
+        <h2>Talks</h2>
+        <ul class="dated">
+            <li><span class="date">2026</span><span><i>Signals, Specifications, Scenarios: A Verifiable Loop for Learning-Enabled Autonomous Driving</i>, Ph.D. Qualifying Examination, Vanderbilt University</span></li>
+            <li><span class="date">2026</span><span><i>Drive Like Humans, Plan Like Machines</i>, oral and poster, CVPR 2026 Autopilot Workshop, Denver, CO</span></li>
+            <li><span class="date">2025</span><span><i>Human-In-The-Loop Classification of Adaptive Cruise Control at a Freeway Scale</i>, ACM/IEEE ICCPS 2025, Irvine, CA</span></li>
+            <li><span class="date">2025</span><span><i>Robustness Verification for Knowledge-Based Logic of Risky Driving Scenes</i>, FICC 2025</span></li>
+            <li><span class="date">2024</span><span><i>Interpretable Finite State Machine Controller: A Case Study on Lane Merge Yield Mode</i>, IEEE ITSC 2024, Edmonton, Canada</span></li>
+        </ul>
+        <ul class="dated" id="more-talks" hidden>
+            <li><span class="date">2024</span><span><i>Runtime Monitoring of Accidents in Driving Recordings</i>, CRA-WP Grad Cohort Workshop for Women, Minneapolis, MN</span></li>
+            <li><span class="date">2024</span><span><i>Using Automated Vehicle Data as a Fitness Tracker for Sustainability</i>, IEEE FISTS 2024, Riverside, CA</span></li>
+            <li><span class="date">2023</span><span><i>Runtime Monitoring of Accidents in Driving Recordings</i>, RV 2023, Thessaloniki, Greece</span></li>
+        </ul>
+        <button class="show-btn" aria-controls="more-talks" aria-expanded="false">Show more...</button>
+    </section>
+
+    <!-- ============================ EXPERIENCE ============================ -->
+    <section class="section" id="experience">
+        <h2>Experience</h2>
+
+        <div class="job">
+            <div class="job-head"><span><span class="role">AI Engineering Intern</span>, UiPath, Bellevue, WA</span><span class="when">May 2026 &ndash; Oct 2026</span></div>
+            <p>Built the end-to-end evaluation harness for UiPath&rsquo;s enterprise RAG platform (Context Grounding), and designed an agentic retrieval mode, a coordinator&ndash;researcher multi-agent loop that improved answer quality by 152% over one-shot semantic search at one-tenth the cost of full-document DeepRAG.</p>
+        </div>
+
+        <div class="job">
+            <div class="job-head"><span><span class="role">Research Intern</span>, Institution Lab Inc., New York, NY</span><span class="when">May 2025 &ndash; Aug 2025</span></div>
+            <p>Led the design and implementation of ALAN (Associative Learning Affective Art Network), an emotion-aware, multilingual, multimodal AI art companion deployed in a VR exhibition (<a href="https://www.youtube.com/watch?v=xRx63aG4G48">demo</a>).</p>
+        </div>
+
+        <div class="job">
+            <div class="job-head"><span><span class="role">Graduate Research Assistant</span>, Vanderbilt University, Nashville, TN</span><span class="when">Aug 2022 &ndash; Present</span></div>
+            <p>Research on safety-aware AI for autonomous vehicles and cyber-physical systems with Prof. Jonathan Sprinkle. Researcher in the <a href="https://circles-consortium.github.io/index.html">CIRCLES</a> consortium; took part in the <a href="https://engineering.vanderbilt.edu/2022/11/23/ai-powered-cruise-control-system-may-pave-the-way-to-fuel-efficiency-and-traffic-relief/">100 AI-powered cruise control cars experiment</a> (<a href="https://www.vanderbilt.edu/quantumpotential/video-series/less-traffic/">micro film</a>).</p>
+        </div>
+
+        <div class="job">
+            <div class="job-head"><span><span class="role">Industry experience</span>, Shanghai and Chengdu, China</span><span class="when">2012 &ndash; 2022</span></div>
+            <p>Business Counselor at Biaoguo Technology (2022); Algorithm Engineer at Full Truck Alliance, building a cargo recommender system serving 1.38 million daily active drivers (2021&ndash;2022); Internal Auditor building risk-control ML models at Lufax Holding (2017&ndash;2021); Project Manager at Shanghai Pudong Development Bank (2015&ndash;2017); Cloud Consultant Intern at Microsoft (2014); Software Engineer at ecSolutions (2012&ndash;2013).</p>
+        </div>
+    </section>
+
+    <!-- ============================ MENTORING & SERVICE ============================ -->
+    <section class="section" id="service">
+        <h2>Mentoring and Service</h2>
+
+        <h3>Mentoring</h3>
+        <ul class="bullets">
+            <li><b>Graduate Team Lead and Mentor</b>, Vanderbilt University, Fall 2023. Led three undergraduates (Yuwei Yang, Yifan Shangguan, Weiyu Yan) in <i>Special Topics: Autonomous Vehicles and Traffic</i>, from design document through Simulink simulation, ROS implementation, and an on-road test on a research vehicle. Resulted in the <a href="#fsm-controller">ITSC 2024 paper</a> (N.P. Zeng Award) and its <a href="#safety-driven-control">T-ITS 2025 extension</a>.</li>
+            <li><b>Undergraduate Research Mentor</b>, NSF CPS Virtual Organization project, 2023&ndash;2024. Mentored Sobenna Onwumelu on web design for the <a href="https://cps-vo.org/">CPS-VO</a>, <a href="https://sos-vo.org/">SoS-VO</a> and <a href="https://sccvo.org/communities">SCC-VO</a> community sites. Resulted in the <a href="#fitness-tracker">FISTS 2024 paper</a>.</li>
+            <li><b>Technical Mentor</b>, Vanderbilt University, 2024&ndash;2025. Guided Stephen Rees in decoding CAN-bus messages from the 100-CAV CIRCLES field experiment. Resulted in the <a href="#transportation-big-data">DESTION 2025 paper</a>.</li>
+        </ul>
+
+        <h3>Service</h3>
+        <ul class="bullets">
+            <li>Reviewed 25 manuscripts for one journal and seven conferences and workshops, 2024&ndash;2026.</li>
+            <li><b>Program Committee:</b> DCAS 2026, Edge Devices, Machine Learning and Edge Computing track</li>
+            <li><b>Journal Reviewer:</b> IEEE Transactions on Mobile Computing (TMC), 2025&ndash;2026</li>
+            <li><b>Conference and Workshop Reviewer:</b> AAAI 2026; CVPR 2026 Autopilot Workshop; IEEE ITSC 2024, 2025, 2026; IEEE IV 2024; IEEE ICVES 2024; TRB Annual Meeting 2025</li>
+        </ul>
+    </section>
+
+    <footer id="footer">
+        Last updated December 2026 &middot; Layout inspired by <a href="https://shurans.github.io/">Shuran Song&rsquo;s homepage</a>
+    </footer>
+
+</div>
+
+<script>
+    // "Show more..." / "Show less..." buttons
+    document.querySelectorAll('.show-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+            var target = document.getElementById(btn.getAttribute('aria-controls'));
+            var opening = target.hidden;
+            target.hidden = !opening;
+            btn.setAttribute('aria-expanded', String(opening));
+            btn.textContent = opening ? 'Show less...' : 'Show more...';
+        });
+    });
+
+    // Publication filter; counts are computed from the list, so they stay correct as papers are added
+    (function () {
+        var pubs = document.querySelectorAll('.pub');
+        var buttons = document.querySelectorAll('.pub-filter button');
+        buttons.forEach(function (btn) {
+            var filter = btn.getAttribute('data-filter');
+            var n = 0;
+            pubs.forEach(function (p) { if (filter === 'all' || p.getAttribute('data-type') === filter) n++; });
+            btn.querySelector('.count').textContent = '(' + n + ')';
+            btn.addEventListener('click', function () {
+                buttons.forEach(function (b) {
+                    b.classList.toggle('active', b === btn);
+                    b.setAttribute('aria-pressed', String(b === btn));
+                });
+                pubs.forEach(function (p) {
+                    p.hidden = !(filter === 'all' || p.getAttribute('data-type') === filter);
+                });
+                document.querySelectorAll('.pub-group').forEach(function (g) {
+                    g.hidden = !g.querySelector('.pub:not([hidden])');
+                });
+            });
+        });
+    })();
+</script>
+</body>
+</html>
