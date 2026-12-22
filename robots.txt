@@ -1,4 +1,2 @@
 User-agent: *
 Disallow:
-
-Sitemap: https://Summer72Wang.github.io/sitemap.xml
