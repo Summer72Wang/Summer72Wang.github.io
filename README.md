@@ -13,12 +13,14 @@ Plain HTML and CSS, with no build step.
 | `favicon.ico`, `icon-192.png`, `apple-touch-icon.png` | Browser tab and home-screen icons |
 | `assets/img/pubs/`, `assets/files/` | Publication teaser images; posters, slides and talk videos |
 | `publications/`, `cv/` | Redirects from the old site's URLs |
+| `assets/claycats/` | The two clay cats that follow the pointer on desktop, and the CATS switch in the header (see its README) |
 
 ## Updating
 
 - **News, talks, honors:** add an `<li>` at the top of the list in `index.html`. Items in the `hidden` list appear after "Show more...".
 - **Publications:** copy one `<div class="pub">` block. Set `data-type` to `journal`, `conference`, `workshop` or `manuscript`; the filter buttons and their counts update automatically. Teaser images go in `assets/img/pubs/` as 540×336 JPGs (shown at 180×112); copy the `pub-thumb has-img` markup from an existing entry. A paper without an image can use the venue-badge form, as the memory-form entry does.
 - **CV:** replace `assets/pdf/Xia_Wang_CV.pdf`.
+- **Cursor cats:** visitors turn them off with the CATS switch in the header. To remove them from the site, delete the `#cats-toggle` button and the `assets/claycats/site.js` script tag in `index.html`.
 
 ## Preview locally
 
