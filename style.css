@@ -346,6 +346,12 @@ a.pub-title:hover { border-bottom: 1px solid var(--navy); }
     line-height: 22px;
 }
 
+/* The links are written without spaces between them; wrap the row as a set of items on narrow screens */
+.pub-links {
+    display: inline-flex;
+    flex-wrap: wrap;
+}
+
 .pub-links .dot {
     color: #c5cbd1;
     margin: 0 8px;
@@ -379,6 +385,82 @@ a.pub-title:hover { border-bottom: 1px solid var(--navy); }
     font-size: 12px;
 }
 
+/* ---------- Cursor cats switch (assets/claycats) ---------- */
+
+.cats-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-left: 26px;
+    padding: 3px 2px;
+    border: 0;
+    border-radius: 4px;
+    background: none;
+    color: var(--muted);
+    font: inherit;
+    font-size: 13px;
+    line-height: 20px;
+    letter-spacing: 0.06em;
+    vertical-align: middle;
+    cursor: pointer;
+}
+
+.cats-toggle:hover { color: var(--link); }
+
+.cats-toggle:focus-visible {
+    outline: 2px solid var(--link);
+    outline-offset: 3px;
+}
+
+.cats-icon {
+    width: 15px;
+    height: 13px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.4;
+    stroke-linejoin: round;
+}
+
+.cats-icon circle {
+    fill: currentColor;
+    stroke: none;
+}
+
+.cats-track {
+    position: relative;
+    width: 26px;
+    height: 14px;
+    border-radius: 7px;
+    background: #d3d9e0;
+    transition: background-color 0.2s;
+}
+
+.cats-track::after {
+    content: "";
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #fff;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s;
+}
+
+.cats-toggle[aria-checked="true"] .cats-track { background: var(--link); }
+.cats-toggle[aria-checked="true"] .cats-track::after { transform: translateX(12px); }
+
+@media (prefers-reduced-motion: reduce) {
+    .cats-track,
+    .cats-track::after { transition: none; }
+}
+
+@media print {
+    [data-clay-cats],
+    .cats-toggle { display: none !important; }
+}
+
 /* ---------- Small screens ---------- */
 
 @media (max-width: 720px) {
@@ -387,6 +469,11 @@ a.pub-title:hover { border-bottom: 1px solid var(--navy); }
         padding: 18px 20px;
         line-height: 24px;
         text-align: center;
+    }
+
+    .cats-toggle {
+        margin-left: 14px;
+        padding: 0 2px;
     }
 
     #profile {
