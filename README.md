@@ -7,8 +7,10 @@ Plain HTML and CSS, with no build step.
 | File | What it holds |
 | --- | --- |
 | `index.html` | All page content: profile, news, publications, honors, talks, experience, service |
+| `404.html` | Page GitHub Pages shows for missing URLs (root-absolute paths) |
 | `style.css` | All styling |
 | `assets/img/profile.jpg` | Profile photo |
+| `assets/img/me-and-cats-*.webp` | Clay illustration with the two cats, in the footer and on the 404 page |
 | `assets/pdf/Xia_Wang_CV.pdf` | CV linked from the header |
 | `favicon.ico`, `icon-192.png`, `apple-touch-icon.png` | Browser tab and home-screen icons |
 | `assets/img/pubs/`, `assets/files/` | Publication teaser images; posters, slides and talk videos |

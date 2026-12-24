@@ -385,6 +385,56 @@ a.pub-title:hover { border-bottom: 1px solid var(--navy); }
     font-size: 12px;
 }
 
+#footer p { margin: 0; }
+
+.footer-cats {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 18px;
+    color: var(--text);
+    font-size: 13px;
+    line-height: 20px;
+}
+
+.footer-cats img {
+    flex: none;
+    width: 80px;
+    height: 80px;
+    border-radius: 12px;
+}
+
+/* Mentions the cursor cats only where the CATS switch can appear (assets/claycats/site.js) */
+.fine-only { display: none; }
+
+@media (any-pointer: fine) {
+    .fine-only { display: inline; }
+}
+
+/* ---------- 404 page (404.html) ---------- */
+
+#not-found {
+    padding: 56px 30px 80px;
+    text-align: center;
+}
+
+#not-found img {
+    width: 280px;
+    max-width: 70%;
+    height: auto;
+    border-radius: 20px;
+}
+
+#not-found p { text-wrap: balance; }
+
+#not-found h1 {
+    margin: 28px 0 8px;
+    color: var(--navy);
+    font-size: 26px;
+    line-height: 32px;
+    font-weight: 400;
+}
+
 /* ---------- Cursor cats switch (assets/claycats) ---------- */
 
 .cats-toggle {
