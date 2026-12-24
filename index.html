@@ -10,12 +10,11 @@
     <meta property="og:image" content="https://summer72wang.github.io/assets/img/profile.jpg">
     <meta property="og:url" content="https://summer72wang.github.io/">
     <script>
-        // Light or dark before the first paint (assets/theme.js runs the switch): the visitor's saved choice, else the system setting
+        // Light, unless this visitor chose the night sky with the switch (assets/theme.js); set before the first paint
         (function () {
             var t = null;
             try { t = localStorage.getItem('theme'); } catch (e) {}
-            if (t !== 'dark' && t !== 'light') t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-            document.documentElement.setAttribute('data-theme', t);
+            document.documentElement.setAttribute('data-theme', t === 'dark' ? 'dark' : 'light');
         })();
     </script>
     <link rel="icon" href="/favicon.ico" sizes="any">

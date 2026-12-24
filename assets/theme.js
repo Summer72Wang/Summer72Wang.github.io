@@ -4,7 +4,7 @@
  *
  * The snippet in each page's <head> sets data-theme on <html> before the first
  * paint, so the page never flashes the wrong colors; this file keeps it in step
- * afterwards. Until the visitor picks a theme it follows the system setting.
+ * afterwards. Every visitor starts in the light theme until they choose.
  * The choice is remembered in localStorage (in memory if storage is blocked)
  * and followed by other open tabs. Under reduced motion the stars hold still,
  * nothing falls, and the theme changes without an animation.
@@ -16,16 +16,12 @@
   const KEY = 'theme';
   const root = document.documentElement;
   const btn = document.getElementById('theme-toggle');
-  const systemDark = matchMedia('(prefers-color-scheme: dark)');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 
   let memory = null; // used when localStorage is unavailable
   const read = () => { try { return localStorage.getItem(KEY); } catch (e) { return memory; } };
   const write = v => { memory = v; try { localStorage.setItem(KEY, v); } catch (e) { /* keep it in memory */ } };
-  const wanted = () => {
-    const v = read();
-    return v === 'dark' || v === 'light' ? v : (systemDark.matches ? 'dark' : 'light');
-  };
+  const wanted = () => (read() === 'dark' ? 'dark' : 'light');
 
   // ---------- The night sky ----------
   //
@@ -346,7 +342,6 @@
       show(next, true);
     });
   }
-  systemDark.addEventListener('change', () => show(wanted(), false)); // no saved choice: follow the system
   reduced.addEventListener('change', () => sky.motionChanged());
   window.addEventListener('storage', ev => { if (ev.key === KEY || ev.key === null) show(wanted(), false); }); // follow other open tabs
   apply(wanted(), false);
