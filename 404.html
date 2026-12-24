@@ -6,6 +6,15 @@
     <title>Page not found · Xia (Summer) Wang</title>
     <meta name="robots" content="noindex">
     <!-- GitHub Pages serves this page for any missing URL, so every path here is root-absolute -->
+    <script>
+        // Light or dark before the first paint (assets/theme.js runs the switch): the visitor's saved choice, else the system setting
+        (function () {
+            var t = null;
+            try { t = localStorage.getItem('theme'); } catch (e) {}
+            if (t !== 'dark' && t !== 'light') t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+            document.documentElement.setAttribute('data-theme', t);
+        })();
+    </script>
     <link rel="icon" href="/favicon.ico" sizes="any">
     <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -19,6 +28,7 @@
 
     <header id="header">
         <a href="/">HOME</a><span class="sep">/</span><a href="/#publications">PUBLICATIONS</a><span class="sep">/</span><a href="/assets/pdf/Xia_Wang_CV.pdf">CV</a>
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-pressed="false" aria-label="Dark mode" title="Switch to the night sky" hidden><svg class="theme-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.5 14.2A8.5 8.5 0 1 1 9.8 3.5a7.8 7.8 0 0 0 10.7 10.7Z"/></svg><svg class="theme-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.55 1.55M17.15 17.15l1.55 1.55M5.3 18.7l1.55-1.55M17.15 6.85l1.55-1.55"/></svg></button>
     </header>
 
     <main id="not-found">
@@ -29,5 +39,6 @@
     </main>
 
 </div>
+<script src="/assets/theme.js" defer></script>
 </body>
 </html>

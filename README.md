@@ -16,6 +16,7 @@ Plain HTML and CSS, with no build step.
 | `assets/img/pubs/`, `assets/files/` | Publication teaser images; posters, slides and talk videos |
 | `publications/`, `cv/` | Redirects from the old site's URLs |
 | `assets/claycats/` | The two clay cats that follow the pointer on desktop, and the CATS switch in the header (see its README) |
+| `assets/theme.js` | The moon/sun switch in the header and the starry night sky of the dark theme |
 
 ## Updating
 
@@ -23,6 +24,7 @@ Plain HTML and CSS, with no build step.
 - **Publications:** copy one `<div class="pub">` block. Set `data-type` to `journal`, `conference`, `workshop` or `manuscript`; the filter buttons and their counts update automatically. Teaser images go in `assets/img/pubs/` as 540×336 JPGs (shown at 180×112); copy the `pub-thumb has-img` markup from an existing entry. A paper without an image can use the venue-badge form, as the memory-form entry does.
 - **CV:** replace `assets/pdf/Xia_Wang_CV.pdf`.
 - **Cursor cats:** visitors turn them off with the CATS switch in the header. To remove them from the site, delete the `#cats-toggle` button and the `assets/claycats/site.js` script tag in `index.html`.
+- **Light and dark themes:** the site follows the visitor's system setting until they press the moon/sun switch, and then remembers their choice. The dark colors are the `:root[data-theme="dark"]` variables near the top of `style.css`. A new page needs the small theme `<script>` at the top of `<head>`, the `#theme-toggle` button and the `assets/theme.js` script tag; copy them from `404.html`.
 
 ## Preview locally
 
